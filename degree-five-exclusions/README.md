@@ -12,3 +12,10 @@ The 135-edge assumption is explicit in the final theorem. [Earlier Lean bounds a
 Claude coordinated independent checks and Codex wrote the Lean proofs.
 With Elan installed, run `lake update`, `lake exe cache get`, and
 `lake env lean H35_131.lean` in this directory.
+
+## Upper bound of 131 with certificates for the 135-edge case
+
+The 135-edge case now has a Lean reduction to 50 concrete CNFs, all refuted
+by external LRAT certificates and two checkers. Together with the exclusions
+above this gives the computer-assisted bound $h_3(5)\le131$.
+[Proof, certificate downloads and reproduction](H35-131.md).
