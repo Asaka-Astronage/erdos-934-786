@@ -88,3 +88,7 @@ definitions. The theorem checks report `propext`, `Classical.choice`, and
 kernel reduction, which can take several minutes. The sources adapt definitions
 from [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures)
 and retain its [Apache 2.0 notice](LICENSE).
+
+## Working draft on the leading coefficient
+
+The [leading-coefficient note](LEADING-COEFFICIENT.md) proposes a general improvement on the coefficient `3/2` for `t ≥ 3`. The paper proof has finite exact-arithmetic checks and awaits independent review and Lean formalization.
