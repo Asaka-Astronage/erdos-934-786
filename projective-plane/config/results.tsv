@@ -1,0 +1,59 @@
+q	t	m	check	method	incidences	target_3m	subfield_order
+23	3	12	PASS	cuspidal_certificate	36	36	
+25	3	13	PASS	cuspidal_certificate	39	39	
+27	3	14	PASS	cuspidal_certificate	42	42	
+27	4	13	PASS	projective_subplane	52	42	3
+29	3	15	PASS	nodal_interval	45	45	
+31	3	15	PASS	nodal_interval	45	48	
+32	3	15	PASS	nodal_interval	45	48	
+37	3	15	PASS	nodal_interval	45	57	
+41	3	21	PASS	nodal_interval	63	63	
+43	3	21	PASS	nodal_interval	63	66	
+47	3	21	PASS	nodal_interval	63	72	
+49	3	21	PASS	nodal_interval	63	75	
+53	3	27	PASS	nodal_interval	81	81	
+59	3	27	PASS	nodal_interval	81	90	
+61	3	27	PASS	nodal_interval	81	93	
+64	3	27	PASS	nodal_interval	81	96	
+64	5	21	PASS	projective_subplane	105	96	4
+64	4	32	PASS	affine_cosets	128	96	4
+64	4	32	PASS	affine_cosets	128	96	8
+67	3	33	PASS	nodal_interval	99	102	
+71	3	33	PASS	nodal_interval	99	108	
+73	3	33	PASS	nodal_interval	99	111	
+79	3	39	PASS	nodal_interval	117	120	
+81	3	39	PASS	nodal_interval	117	123	
+81	4	13	PASS	projective_subplane	52	123	3
+81	4	36	PASS	affine_cosets	144	123	9
+83	3	39	PASS	nodal_interval	117	126	
+89	3	45	PASS	nodal_interval	135	135	
+97	3	45	PASS	nodal_interval	135	147	
+101	3	51	PASS	nodal_interval	153	153	
+103	3	51	PASS	nodal_interval	153	156	
+107	3	51	PASS	nodal_interval	153	162	
+109	3	51	PASS	nodal_interval	153	165	
+113	3	57	PASS	nodal_interval	171	171	
+121	3	57	PASS	nodal_interval	171	183	
+121	5	55	PASS	affine_cosets	275	183	11
+125	3	63	PASS	nodal_interval	189	189	
+125	6	31	PASS	projective_subplane	186	189	5
+125	5	50	PASS	affine_cosets	250	189	5
+127	3	63	PASS	nodal_interval	189	192	
+128	3	63	PASS	nodal_interval	189	192	
+131	3	63	PASS	nodal_interval	189	198	
+137	3	69	PASS	nodal_interval	207	207	
+139	3	69	PASS	nodal_interval	207	210	
+149	3	75	PASS	nodal_interval	225	225	
+151	3	75	PASS	nodal_interval	225	228	
+157	3	75	PASS	nodal_interval	225	237	
+163	3	81	PASS	nodal_interval	243	246	
+167	3	81	PASS	nodal_interval	243	252	
+169	3	81	PASS	nodal_interval	243	255	
+169	6	78	PASS	affine_cosets	468	255	13
+173	3	87	PASS	nodal_interval	261	261	
+179	3	87	PASS	nodal_interval	261	270	
+181	3	87	PASS	nodal_interval	261	273	
+191	3	93	PASS	nodal_interval	279	288	
+193	3	93	PASS	nodal_interval	279	291	
+197	3	99	PASS	nodal_interval	297	297	
+199	3	99	PASS	nodal_interval	297	300

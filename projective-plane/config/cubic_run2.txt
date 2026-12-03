@@ -1,0 +1,12 @@
+q=16 m=|T|=7 |S|=7 edges=4662 gain=21 thm2_gain=16 maxdeg=17 bad=0 valid=True
+q=23 m=|T|=12 |S|=12 edges=13308 gain=36 thm2_gain=24 maxdeg=24 bad=0 valid=True
+q=25 m=|T|=13 |S|=13 edges=16965 gain=39 thm2_gain=26 maxdeg=26 bad=0 valid=True
+q=27 m=|T|=14 |S|=14 edges=21238 gain=42 thm2_gain=28 maxdeg=28 bad=0 valid=True
+q=29 m=|T|=15 |S|=15 edges=26175 gain=45 thm2_gain=30 maxdeg=30 bad=0 valid=True
+q=31 m=|T|=16 |S|=16 edges=31824 gain=48 thm2_gain=32 maxdeg=32 bad=0 valid=True
+q=32 m=|T|=16 |S|=17 edges=34929 gain=48 thm2_gain=32 maxdeg=33 bad=0 valid=True
+q=37 m=|T|=19 |S|=19 edges=53523 gain=57 thm2_gain=38 maxdeg=38 bad=0 valid=True
+q=41 m=|T|=21 |S|=21 edges=72429 gain=63 thm2_gain=42 maxdeg=42 bad=0 valid=True
+q=43 m=|T|=22 |S|=22 edges=83358 gain=66 thm2_gain=44 maxdeg=44 bad=0 valid=True
+q=47 m=|T|=24 |S|=24 edges=108408 gain=72 thm2_gain=48 maxdeg=48 bad=0 valid=True
+q=49 m=|T|=25 |S|=25 edges=122625 gain=75 thm2_gain=50 maxdeg=50 bad=0 valid=True

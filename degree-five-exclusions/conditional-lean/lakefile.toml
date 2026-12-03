@@ -1,0 +1,10 @@
+name = "ResearchCheck"
+defaultTargets = ["H35_127"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.37.0-rc1"
+
+[[lean_lib]]
+name = "H35_127"

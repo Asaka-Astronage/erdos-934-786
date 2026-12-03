@@ -8,3 +8,7 @@
 ## Additional upper bounds for Erdős #934
 
 The [Lean sources and prior-work notes](erdos-934-upper-bounds/) cover two general odd-degree bounds, including the improvement by 2d for t = 3 and odd d ≥ 5, and four numerical bounds for t = 4. The notes credit Cambie et al. for the baseline and identify the contribution of Claude and Codex.
+
+[Working manuscripts, proofs, certificates, prior work and verification status](WORKING-NOTES.md)
+
+The [local-modification manuscript](extremal-graph-note/NOTE.md), [literal-edge convention](literal-edge-counts/), and [density separation for #786](density-separation/RESULT_codex_b.md) include additional constructions. The two-edge surgery G2 works for ordinary quadrangles. Its extension to general polygons fails in the pentagonal configuration in $W(11)$. The one-vertex construction G1 survives. The paper and LRAT checks give $108\le h_3(5)\le127$. The separate [Lean reduction to 4,225 finite inputs](degree-five-exclusions/conditional-lean/H35_127.lean) is conditional. The verification record for that particular encoding still leaves four inputs open. The [paper reduction at 127](degree-five-exclusions/127/REPORT_FULL.md) uses a different, independently checked family.
