@@ -12,3 +12,10 @@ Each entry links to its mathematical argument or computation. The notes record t
 - [degree-five-exclusions/conditional-lean](degree-five-exclusions/conditional-lean/H35_127.lean) · [資料](degree-five-exclusions/conditional-lean/) — Lean による条件付き帰着。4,225 件中 4,221 件に証明書があり、残る4件はこの符号化で未認証。
 
 [Upper natural and logarithmic densities for #786](density-separation/RESULT_codex_b.md) · [Regenerating the #934 certificates](degree-five-exclusions/127/README.md)
+
+
+## 追加の証明と再現資料
+
+- [206 辺の排除と 204 辺で残る場合](degree-four-exclusions/206/PROOF.md). 最終草稿では206辺を排除し h₄(4)≤205 と主張。整数検査器を同梱。205の内部 ChatGPT 査読・Lean による確認は未記録。Lean で確認済みの上界は207。204辺では6・7閉路の場合が残る。
+
+上の補遺で格・ChatGPT 査読・独立検査・Lean の記載がない項目は、その段階を確認できていない。文献と仮定は各本文に示す。
